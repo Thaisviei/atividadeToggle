@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo Toggle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <mein class="cartoes" id="cartoes">
+        <article class="cartao">
+            <img src="https://admin.paytour.com.br/thumbnails/2524335/thumbnail"alt="buraco do padre">
+            <div class="texto">
+                <h3>Burado do Padre</h3>
+                <p>Um excelente local turistico.</p>
+                <button>Saiba mais</button>
+            </div>
+        </article>
+    </mein>
+    <button class="alternar" onclick="esconder()">Alternar</button>
+    <script>
+        function esconder(){
+            var elemento = document.getElementById("cartoes");
+            elemento.classList.toggle("desativa");
+        }
+    </script>
+</body>
+</html>
