@@ -1,28 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Exemplo Toggle</title>
+    <title>Cartões com Botão Abaixo</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <mein class="cartoes" id="cartoes">
-        <article class="cartao">
-            <img src="https://admin.paytour.com.br/thumbnails/2524335/thumbnail"alt="buraco do padre">
+
+    <div class="cartoes" id="cartoes">
+        <div class="cartao" id="cartao1">
+            <img src="https://pt.quizur.com/_image?href=https://img.quizur.com/f/img63ddc47497f9f0.97595827.jpg?lastEdited=1675478135&w=1024&h=1024&f=webp" alt="BTS">
             <div class="texto">
-                <h3>Burado do Padre</h3>
-                <p>Um excelente local turistico.</p>
+                <h3>Bangtan Boys</h3>
+                <p id="texto1">BTS, também conhecido como Bangtan Sonyeondan ou Beyond The Scene, é um grupo sul-coreano de sete membros formado pela Big Hit Entertainment (agora HYBE) em 2013.</p>
                 <button>Saiba mais</button>
             </div>
-        </article>
-    </mein>
-    <button class="alternar" onclick="esconder()">Alternar</button>
+        </div>
+
+        <div class="cartao desativa" id="cartao2">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCmcb6Jrf59QO4sjgVw95irkLVn16g8ushXQ&s" alt="Stray Kids">
+            <div class="texto">
+                <h3>Stray Kids</h3>
+                <p id="texto2">Stray Kids é um grupo masculino sul-coreano formado em 2017 pela JYP Entertainment através do reality show de mesmo nome.  É composto por oito integrantes: Bang Chan, Lee Know, Changbin, Hyunjin, Han, Felix, Seungmin e I.N.</p>
+                <button>Saiba mais</button>
+            </div>
+        </div>
+    </div>
+
+    <button class="alternar" onclick="alternarCartoes()">Alternar</button>
+
     <script>
-        function esconder(){
-            var elemento = document.getElementById("cartoes");
-            elemento.classList.toggle("desativa");
+        const extras = [
+            "📌BTS já discursou na ONU representando a juventude e abordando temas como autoestima e amor-próprio.",
+            "📌Stray Kids é conhecido por escrever e produzir a maior parte de suas músicas, trazendo autenticidade ao grupo."
+        ];
+
+        function alternarCartoes(){
+
+        let cartao1 = document.getElementById("cartao1");
+        let cartao2 = document.getElementById("cartao2");
+
+        cartao1.classList.toggle("desativa");
+        cartao2.classList.toggle("desativa");
+
         }
-    </script>
+
+        </script>
 </body>
 </html>
